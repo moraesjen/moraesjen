@@ -20,7 +20,7 @@ setup:
   os:      Linux ♥ (Fedora + Hyprland)
   skills:  configuração de servidores, personalização do sistema
 quests:
-  - estágio em infraestrutura de TI · Condomínio Ninho Residencial (2026 → agora)
+  - técnica de TI · Condomínio Ninho Residencial (2026 → agora)
   - dev frontend · C'évolu Tecnologia (2025 → 2026)
 ```
 
