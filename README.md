@@ -16,9 +16,7 @@ xp:
   backend:         ████████░░░░  PHP, Laravel
   mobile:          ███████░░░░░  Capacitor (Android)
   infraestrutura:  █████████░░░  redes, fibra, CFTV, controle de acesso
-setup:
-  os:      Linux ♥ (Fedora + Hyprland)
-  skills:  configuração de servidores, personalização do sistema
+  linux:           █████████░░░  Fedora + Hyprland, servidores, personalização
 quests:
   - técnica de TI · Condomínio Ninho Residencial (2026 → agora)
   - dev frontend · C'évolu Tecnologia (2025 → 2026)
