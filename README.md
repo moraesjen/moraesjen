@@ -11,13 +11,14 @@ nome:    Jennyfer Moraes
 classe:  Dev Fullstack · Técnica de TI
 base:    Mossoró, RN
 guilda:  IFRN (Técnico em Informática · TSI)
-os fav:  Linux ♥ (Fedora + Hyprland)
-         configuro servidores e personalizo o sistema do meu jeito
 xp:
   frontend:        ██████████░░  React, TypeScript, Tailwind
   backend:         ████████░░░░  PHP, Laravel
   mobile:          ███████░░░░░  Capacitor (Android)
   infraestrutura:  █████████░░░  redes, fibra, CFTV, controle de acesso
+setup:
+  os:      Linux ♥ (Fedora + Hyprland)
+  skills:  configuração de servidores, personalização do sistema
 quests:
   - estágio em infraestrutura de TI · Condomínio Ninho Residencial (2026 → agora)
   - dev frontend · C'évolu Tecnologia (2025 → 2026)
