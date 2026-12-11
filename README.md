@@ -16,6 +16,7 @@ xp:
   backend:         ████████░░░░  PHP, Laravel
   mobile:          ███████░░░░░  Capacitor (Android)
   infraestrutura:  █████████░░░  redes, fibra, CFTV, controle de acesso
+  linux:           ████████░░░░  terminal, servidores (e é o sistema favorito ♥)
 quests:
   - estágio em infraestrutura de TI · Condomínio Ninho Residencial (2026 → agora)
   - dev frontend · C'évolu Tecnologia (2025 → 2026)
@@ -34,6 +35,7 @@ quests:
 ![Vite](https://img.shields.io/badge/Vite-1a1a2e?style=for-the-badge&logo=vite&logoColor=646CFF)
 ![Capacitor](https://img.shields.io/badge/Capacitor-1a1a2e?style=for-the-badge&logo=capacitor&logoColor=119EFF)
 ![Git](https://img.shields.io/badge/Git-1a1a2e?style=for-the-badge&logo=git&logoColor=F05032)
+![Linux](https://img.shields.io/badge/Linux-1a1a2e?style=for-the-badge&logo=linux&logoColor=FCC624)
 
 </div>
 
