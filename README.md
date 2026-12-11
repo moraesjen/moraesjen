@@ -17,6 +17,12 @@ xp:
   mobile:          ███████░░░░░  Capacitor (Android)
   infraestrutura:  █████████░░░  redes, fibra, CFTV, controle de acesso
   linux:           █████████░░░  Fedora + Hyprland, servidores, personalização
+skills:
+  dev:     React, TypeScript, JavaScript, HTML, CSS, Tailwind, PHP, Laravel, Vite, Capacitor, Git
+  linux:   Fedora, Hyprland, terminal, configuração de servidores, personalização do sistema
+  redes:   cabeamento, fibra óptica, switches, IPs, servidor de arquivos e permissões
+  infra:   CFTV (HikCentral), controle de acesso facial, LPR, relés e temporizadores, rádios
+  suporte: hardware, manutenção, formatação, instalação de programas
 quests:
   - técnica de TI · Condomínio Ninho Residencial (2026 → agora)
   - dev frontend · C'évolu Tecnologia (2025 → 2026)
