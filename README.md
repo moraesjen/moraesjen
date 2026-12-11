@@ -105,7 +105,7 @@ Um condomínio enorme, sempre crescendo, e um setor de TI de duas pessoas: a est
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a2e?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/SEU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a2e?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/jennyfer-moraes-a45b6332b)
 
 ```
  ┌───────────────────────────────┐
