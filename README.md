@@ -12,6 +12,7 @@ classe:  Dev Fullstack · Técnica de TI
 base:    Mossoró, RN
 guilda:  IFRN (Técnico em Informática · TSI)
 os fav:  Linux ♥ (Fedora + Hyprland)
+         configuro servidores e personalizo o sistema do meu jeito
 xp:
   frontend:        ██████████░░  React, TypeScript, Tailwind
   backend:         ████████░░░░  PHP, Laravel
