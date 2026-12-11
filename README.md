@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2800&pause=900&color=CA217C&center=true&vCenter=true&width=620&height=60&lines=%3E_+ol%C3%A1%2C+eu+sou+a+jennyfer!;dev+fullstack;press+start+pra+continuar..." alt="olá, eu sou a jennyfer" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2800&pause=900&color=CA217C&center=true&vCenter=true&width=620&height=60&lines=%3E_+ol%C3%A1%2C+eu+sou+a+jennyfer!;dev+fullstack+%2B+TI;press+start+pra+continuar..." alt="olá, eu sou a jennyfer" />
 
 </div>
 
@@ -8,7 +8,7 @@
 
 ```yaml
 nome:    Jennyfer Moraes
-classe:  Dev Fullstack
+classe:  Dev Fullstack · Técnica de TI
 base:    Mossoró, RN
 guilda:  IFRN (Técnico em Informática · TSI)
 xp:
