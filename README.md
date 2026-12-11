@@ -11,12 +11,12 @@ nome:    Jennyfer Moraes
 classe:  Dev Fullstack · Técnica de TI
 base:    Mossoró, RN
 guilda:  IFRN (Técnico em Informática · TSI)
+os fav:  Linux ♥ (Fedora + Hyprland)
 xp:
   frontend:        ██████████░░  React, TypeScript, Tailwind
   backend:         ████████░░░░  PHP, Laravel
   mobile:          ███████░░░░░  Capacitor (Android)
   infraestrutura:  █████████░░░  redes, fibra, CFTV, controle de acesso
-  linux:           ████████░░░░  terminal, servidores (e é o sistema favorito ♥)
 quests:
   - estágio em infraestrutura de TI · Condomínio Ninho Residencial (2026 → agora)
   - dev frontend · C'évolu Tecnologia (2025 → 2026)
@@ -36,6 +36,8 @@ quests:
 ![Capacitor](https://img.shields.io/badge/Capacitor-1a1a2e?style=for-the-badge&logo=capacitor&logoColor=119EFF)
 ![Git](https://img.shields.io/badge/Git-1a1a2e?style=for-the-badge&logo=git&logoColor=F05032)
 ![Linux](https://img.shields.io/badge/Linux-1a1a2e?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Fedora](https://img.shields.io/badge/Fedora-1a1a2e?style=for-the-badge&logo=fedora&logoColor=51A2DA)
+![Hyprland](https://img.shields.io/badge/Hyprland-1a1a2e?style=for-the-badge&logo=hyprland&logoColor=58E1FF)
 
 </div>
 
