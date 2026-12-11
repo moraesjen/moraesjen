@@ -41,12 +41,7 @@ quests:
 
 **[meaow-os](https://github.com/moraesjen/meaow-os)** · app de organização pessoal com cara de computador antigo em pixel art (to-do, hábitos, diário, notas, finanças). React + TypeScript + Tailwind, rodando no Android com Capacitor.
 
-## high score
-
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=moraesjen&show_icons=true&hide_border=true&bg_color=1a1a2e&title_color=CA217C&icon_color=F8BBD6&text_color=FFE4F5" alt="estatísticas no github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moraesjen&layout=compact&hide_border=true&bg_color=1a1a2e&title_color=CA217C&text_color=FFE4F5" alt="linguagens mais usadas" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a2e?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/jennyfer-moraes-a45b6332b)
 
